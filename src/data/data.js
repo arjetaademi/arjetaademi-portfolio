@@ -20,7 +20,7 @@ export const PROJECTS = [
     title: "Bookly Beauty",
      text: "Book and manage lash lift and brow lamination appointments online ",
      tags: ["React","Javascript","Supabase","CSS"],
-     demo: "https://bookly-beauy.netlify.app/",
+     demo: "https://bookly-beauty.netlify.app/",
      code : "https://github.com/arjetaademi/Bookly",
      },
      {
